@@ -3,7 +3,7 @@
 ## Preparação para GitHub e Vercel
 
 - [x] Conferir o repositório de destino `diegocoodes/spain`: vazio, branch padrão `main`, acesso de escrita disponível.
-- [ ] Enviar o commit inicial e confirmar a branch remota.
+- [x] Enviar o commit inicial e confirmar a branch remota `main` em https://github.com/diegocoodes/spain (commit inicial `ae73931`).
 
 - [x] Trocar a identidade visível para Fernanda, incluindo títulos, PWA, perfil, iniciais e exemplos.
 - [x] Manter banco local e IDs, preservar histórico e compatibilidade de backups.
