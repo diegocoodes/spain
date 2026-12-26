@@ -1,0 +1,16 @@
+.git
+.github
+.next
+node_modules
+.env*
+artifacts
+references
+scripts
+tests
+test-results
+playwright-report
+coverage
+*.pdf
+*.tsbuildinfo
+public/narration/*.wav
+*-backup*.json

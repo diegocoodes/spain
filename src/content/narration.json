@@ -1,0 +1,1437 @@
+{
+  "Hola": {
+    "src": "/narration/lesson-01-words-1.mp3",
+    "start": 0.15,
+    "end": 2.95
+  },
+  "Buenos días": {
+    "src": "/narration/lesson-01-words-1.mp3",
+    "start": 3.5500000000000003,
+    "end": 6.35
+  },
+  "Buenas tardes": {
+    "src": "/narration/lesson-01-words-1.mp3",
+    "start": 6.949999999999999,
+    "end": 9.75
+  },
+  "Buenas noches": {
+    "src": "/narration/lesson-01-words-1.mp3",
+    "start": 10.35,
+    "end": 13.15
+  },
+  "¿Qué tal?": {
+    "src": "/narration/lesson-01-words-1.mp3",
+    "start": 13.75,
+    "end": 16.55
+  },
+  "¿Cómo estás?": {
+    "src": "/narration/lesson-01-words-1.mp3",
+    "start": 17.150000000000002,
+    "end": 19.950000000000003
+  },
+  "¿Cómo está usted?": {
+    "src": "/narration/lesson-01-d3.mp3",
+    "start": 7.6499999999999995,
+    "end": 10.95
+  },
+  "Muy bien, gracias": {
+    "src": "/narration/lesson-01-words-1.mp3",
+    "start": 24.150000000000002,
+    "end": 27.25
+  },
+  "Más o menos": {
+    "src": "/narration/lesson-01-words-1.mp3",
+    "start": 27.85,
+    "end": 30.950000000000003
+  },
+  "¿Y tú?": {
+    "src": "/narration/lesson-01-words-1.mp3",
+    "start": 31.450000000000003,
+    "end": 34.35
+  },
+  "¿Y usted?": {
+    "src": "/narration/lesson-01-words-1.mp3",
+    "start": 34.85,
+    "end": 37.75
+  },
+  "Me llamo Diego": {
+    "src": "/narration/lesson-01-words-1.mp3",
+    "start": 38.25,
+    "end": 41.35
+  },
+  "Soy Diego": {
+    "src": "/narration/lesson-01-words-1.mp3",
+    "start": 41.95,
+    "end": 44.75
+  },
+  "¿Cómo te llamas?": {
+    "src": "/narration/lesson-01-words-1.mp3",
+    "start": 45.35,
+    "end": 48.45
+  },
+  "Mucho gusto": {
+    "src": "/narration/lesson-01-words-1.mp3",
+    "start": 49.050000000000004,
+    "end": 51.85
+  },
+  "Encantado": {
+    "src": "/narration/lesson-01-words-1.mp3",
+    "start": 52.45,
+    "end": 55.25
+  },
+  "Soy de Brasil": {
+    "src": "/narration/lesson-01-words-1.mp3",
+    "start": 55.85,
+    "end": 58.95
+  },
+  "Vivo en Recife": {
+    "src": "/narration/lesson-01-words-1.mp3",
+    "start": 59.45,
+    "end": 62.550000000000004
+  },
+  "Hasta luego": {
+    "src": "/narration/lesson-01-words-2.mp3",
+    "start": 0.15,
+    "end": 2.95
+  },
+  "Hasta mañana": {
+    "src": "/narration/lesson-01-words-2.mp3",
+    "start": 3.5500000000000003,
+    "end": 6.35
+  },
+  "Nos vemos": {
+    "src": "/narration/lesson-01-words-2.mp3",
+    "start": 6.949999999999999,
+    "end": 9.75
+  },
+  "Adiós": {
+    "src": "/narration/lesson-01-words-2.mp3",
+    "start": 10.35,
+    "end": 13.15
+  },
+  "Por favor": {
+    "src": "/narration/lesson-01-words-2.mp3",
+    "start": 13.75,
+    "end": 16.55
+  },
+  "Gracias": {
+    "src": "/narration/lesson-01-words-2.mp3",
+    "start": 17.150000000000002,
+    "end": 19.950000000000003
+  },
+  "De nada": {
+    "src": "/narration/lesson-01-words-2.mp3",
+    "start": 20.55,
+    "end": 23.35
+  },
+  "Perdón": {
+    "src": "/narration/lesson-01-words-2.mp3",
+    "start": 23.85,
+    "end": 26.75
+  },
+  "Disculpa": {
+    "src": "/narration/lesson-01-words-2.mp3",
+    "start": 27.25,
+    "end": 30.150000000000002
+  },
+  "apodo": {
+    "src": "/narration/lesson-01-words-2.mp3",
+    "start": 30.650000000000002,
+    "end": 33.550000000000004
+  },
+  "avergonzado": {
+    "src": "/narration/lesson-01-words-2.mp3",
+    "start": 34.050000000000004,
+    "end": 36.95
+  },
+  "¿De dónde eres?": {
+    "src": "/narration/lesson-01-words-2.mp3",
+    "start": 37.45,
+    "end": 40.65
+  },
+  "¿Cómo estás hoy?": {
+    "src": "/narration/lesson-01-words-2.mp3",
+    "start": 41.15,
+    "end": 44.25
+  },
+  "¡Hola! ¿Está libre esta silla?": {
+    "src": "/narration/lesson-01-d1.mp3",
+    "start": 0.15,
+    "end": 4.05
+  },
+  "Sí, claro. Soy Diego.": {
+    "src": "/narration/lesson-01-d1.mp3",
+    "start": 4.449999999999999,
+    "end": 7.85
+  },
+  "Me llamo Lucía. Mucho gusto.": {
+    "src": "/narration/lesson-01-d1.mp3",
+    "start": 8.25,
+    "end": 12.15
+  },
+  "Encantado. ¿Cómo estás?": {
+    "src": "/narration/lesson-01-d1.mp3",
+    "start": 12.549999999999999,
+    "end": 15.95
+  },
+  "Muy bien, gracias. ¿Y tú?": {
+    "src": "/narration/lesson-01-d1.mp3",
+    "start": 16.35,
+    "end": 20.25
+  },
+  "Bien. Soy de Brasil y vivo en Recife.": {
+    "src": "/narration/lesson-01-d1.mp3",
+    "start": 20.650000000000002,
+    "end": 26.450000000000003
+  },
+  "¡Hola! ¿Está libre esta silla? Sí, claro. Soy Diego. Me llamo Lucía. Mucho gusto. Encantado. ¿Cómo estás? Muy bien, gracias. ¿Y tú? Bien. Soy de Brasil y vivo en Recife.": {
+    "src": "/narration/lesson-01-d1.mp3",
+    "start": 0,
+    "end": 26.7
+  },
+  "Buenos días. ¿Cómo te llamas?": {
+    "src": "/narration/lesson-01-d2.mp3",
+    "start": 0.15,
+    "end": 4.05
+  },
+  "Me llamo Diego. ¿Y usted?": {
+    "src": "/narration/lesson-01-d2.mp3",
+    "start": 4.449999999999999,
+    "end": 8.45
+  },
+  "Soy Sofía, tu profesora.": {
+    "src": "/narration/lesson-01-d2.mp3",
+    "start": 8.85,
+    "end": 12.15
+  },
+  "Mucho gusto, profesora.": {
+    "src": "/narration/lesson-01-d2.mp3",
+    "start": 12.549999999999999,
+    "end": 15.95
+  },
+  "Bienvenido. ¿Cómo estás hoy?": {
+    "src": "/narration/lesson-01-d2.mp3",
+    "start": 16.35,
+    "end": 19.650000000000002
+  },
+  "Muy bien, gracias.": {
+    "src": "/narration/lesson-01-d2.mp3",
+    "start": 20.05,
+    "end": 23.450000000000003
+  },
+  "Buenos días. ¿Cómo te llamas? Me llamo Diego. ¿Y usted? Soy Sofía, tu profesora. Mucho gusto, profesora. Bienvenido. ¿Cómo estás hoy? Muy bien, gracias.": {
+    "src": "/narration/lesson-01-d2.mp3",
+    "start": 0,
+    "end": 23.8
+  },
+  "Buenas tardes. Soy Elena.": {
+    "src": "/narration/lesson-01-d3.mp3",
+    "start": 0.15,
+    "end": 3.45
+  },
+  "Mucho gusto. Soy Diego.": {
+    "src": "/narration/lesson-01-d3.mp3",
+    "start": 3.85,
+    "end": 7.25
+  },
+  "Muy bien, gracias. ¿Y usted?": {
+    "src": "/narration/lesson-01-d3.mp3",
+    "start": 11.35,
+    "end": 15.35
+  },
+  "Bien, gracias. Hasta mañana.": {
+    "src": "/narration/lesson-01-d3.mp3",
+    "start": 15.75,
+    "end": 19.05
+  },
+  "Hasta mañana, Elena.": {
+    "src": "/narration/lesson-01-d3.mp3",
+    "start": 19.450000000000003,
+    "end": 22.85
+  },
+  "Buenas tardes. Soy Elena. Mucho gusto. Soy Diego. ¿Cómo está usted? Muy bien, gracias. ¿Y usted? Bien, gracias. Hasta mañana. Hasta mañana, Elena.": {
+    "src": "/narration/lesson-01-d3.mp3",
+    "start": 0,
+    "end": 23.1
+  },
+  "casa": {
+    "src": "/narration/lesson-02-words-1.mp3",
+    "start": 0.15,
+    "end": 2.95
+  },
+  "calle": {
+    "src": "/narration/lesson-02-words-1.mp3",
+    "start": 3.5500000000000003,
+    "end": 6.35
+  },
+  "gente": {
+    "src": "/narration/lesson-02-words-1.mp3",
+    "start": 6.949999999999999,
+    "end": 9.75
+  },
+  "jardín": {
+    "src": "/narration/lesson-02-words-1.mp3",
+    "start": 10.35,
+    "end": 13.15
+  },
+  "hola": {
+    "src": "/narration/lesson-02-words-1.mp3",
+    "start": 13.75,
+    "end": 16.55
+  },
+  "hijo": {
+    "src": "/narration/lesson-02-words-1.mp3",
+    "start": 17.150000000000002,
+    "end": 19.950000000000003
+  },
+  "niño": {
+    "src": "/narration/lesson-02-words-1.mp3",
+    "start": 20.55,
+    "end": 23.35
+  },
+  "mañana": {
+    "src": "/narration/lesson-02-words-1.mp3",
+    "start": 23.85,
+    "end": 26.75
+  },
+  "trabajo": {
+    "src": "/narration/lesson-02-words-1.mp3",
+    "start": 27.25,
+    "end": 30.150000000000002
+  },
+  "zapato": {
+    "src": "/narration/lesson-02-words-1.mp3",
+    "start": 30.650000000000002,
+    "end": 33.550000000000004
+  },
+  "queso": {
+    "src": "/narration/lesson-02-words-1.mp3",
+    "start": 34.050000000000004,
+    "end": 36.95
+  },
+  "perro": {
+    "src": "/narration/lesson-02-words-1.mp3",
+    "start": 37.45,
+    "end": 40.35
+  },
+  "pero": {
+    "src": "/narration/lesson-02-words-1.mp3",
+    "start": 40.85,
+    "end": 43.75
+  },
+  "carro": {
+    "src": "/narration/lesson-02-words-1.mp3",
+    "start": 44.25,
+    "end": 47.15
+  },
+  "caro": {
+    "src": "/narration/lesson-02-words-1.mp3",
+    "start": 47.65,
+    "end": 50.550000000000004
+  },
+  "lluvia": {
+    "src": "/narration/lesson-02-words-1.mp3",
+    "start": 51.050000000000004,
+    "end": 53.95
+  },
+  "yo": {
+    "src": "/narration/lesson-02-words-1.mp3",
+    "start": 54.45,
+    "end": 57.35
+  },
+  "taza": {
+    "src": "/narration/lesson-02-words-1.mp3",
+    "start": 57.85,
+    "end": 60.75
+  },
+  "taller": {
+    "src": "/narration/lesson-02-words-1.mp3",
+    "start": 61.25,
+    "end": 64.14999999999999
+  },
+  "ratón": {
+    "src": "/narration/lesson-02-words-2.mp3",
+    "start": 0.15,
+    "end": 2.95
+  },
+  "correo": {
+    "src": "/narration/lesson-02-words-2.mp3",
+    "start": 3.5500000000000003,
+    "end": 6.35
+  },
+  "¿Cómo se escribe tu nombre?": {
+    "src": "/narration/lesson-02-words-2.mp3",
+    "start": 6.949999999999999,
+    "end": 11.25
+  },
+  "¿Puedes deletrear tu apellido?": {
+    "src": "/narration/lesson-02-words-2.mp3",
+    "start": 11.85,
+    "end": 15.549999999999999
+  },
+  "¿Cuál es tu correo?": {
+    "src": "/narration/lesson-02-d2.mp3",
+    "start": 0.15,
+    "end": 3.45
+  },
+  "Buenos días. ¿Tu nombre?": {
+    "src": "/narration/lesson-02-d1.mp3",
+    "start": 0.15,
+    "end": 3.45
+  },
+  "Me llamo Diego.": {
+    "src": "/narration/lesson-02-d1.mp3",
+    "start": 3.85,
+    "end": 7.25
+  },
+  "¿Puedes deletrearlo?": {
+    "src": "/narration/lesson-02-d1.mp3",
+    "start": 7.6499999999999995,
+    "end": 10.95
+  },
+  "De, i, e, ge, o.": {
+    "src": "/narration/lesson-02-d1.mp3",
+    "start": 11.35,
+    "end": 15.35
+  },
+  "Gracias. ¿Y tu apellido?": {
+    "src": "/narration/lesson-02-d1.mp3",
+    "start": 15.75,
+    "end": 19.05
+  },
+  "Silva: ese, i, ele, uve, a.": {
+    "src": "/narration/lesson-02-d1.mp3",
+    "start": 19.450000000000003,
+    "end": 24.05
+  },
+  "Buenos días. ¿Tu nombre? Me llamo Diego. ¿Puedes deletrearlo? De, i, e, ge, o. Gracias. ¿Y tu apellido? Silva: ese, i, ele, uve, a.": {
+    "src": "/narration/lesson-02-d1.mp3",
+    "start": 0,
+    "end": 24.3
+  },
+  "Diego punto dev arroba ejemplo punto com.": {
+    "src": "/narration/lesson-02-d2.mp3",
+    "start": 3.85,
+    "end": 9.049999999999999
+  },
+  "¿Dev con be o con uve?": {
+    "src": "/narration/lesson-02-d2.mp3",
+    "start": 9.45,
+    "end": 13.95
+  },
+  "Con uve: de, e, uve.": {
+    "src": "/narration/lesson-02-d2.mp3",
+    "start": 14.35,
+    "end": 18.35
+  },
+  "Perfecto. ¿Ejemplo con jota?": {
+    "src": "/narration/lesson-02-d2.mp3",
+    "start": 18.75,
+    "end": 22.05
+  },
+  "Sí, con jota. Gracias.": {
+    "src": "/narration/lesson-02-d2.mp3",
+    "start": 22.450000000000003,
+    "end": 25.85
+  },
+  "¿Cuál es tu correo? Diego punto dev arroba ejemplo punto com. ¿Dev con be o con uve? Con uve: de, e, uve. Perfecto. ¿Ejemplo con jota? Sí, con jota. Gracias.": {
+    "src": "/narration/lesson-02-d2.mp3",
+    "start": 0,
+    "end": 26.1
+  },
+  "¿Su apellido es Pena?": {
+    "src": "/narration/lesson-02-d3.mp3",
+    "start": 0.15,
+    "end": 3.45
+  },
+  "No, es Peña.": {
+    "src": "/narration/lesson-02-d3.mp3",
+    "start": 3.85,
+    "end": 7.25
+  },
+  "¿Con eñe?": {
+    "src": "/narration/lesson-02-d3.mp3",
+    "start": 7.6499999999999995,
+    "end": 10.95
+  },
+  "Sí: pe, e, eñe, a.": {
+    "src": "/narration/lesson-02-d3.mp3",
+    "start": 11.35,
+    "end": 15.35
+  },
+  "Peña. ¿Es correcto?": {
+    "src": "/narration/lesson-02-d3.mp3",
+    "start": 15.75,
+    "end": 19.05
+  },
+  "Sí, muchas gracias.": {
+    "src": "/narration/lesson-02-d3.mp3",
+    "start": 19.450000000000003,
+    "end": 22.85
+  },
+  "¿Su apellido es Pena? No, es Peña. ¿Con eñe? Sí: pe, e, eñe, a. Peña. ¿Es correcto? Sí, muchas gracias.": {
+    "src": "/narration/lesson-02-d3.mp3",
+    "start": 0,
+    "end": 23.1
+  },
+  "¿Cuántos años tienes?": {
+    "src": "/narration/lesson-03-d3.mp3",
+    "start": 0.15,
+    "end": 3.45
+  },
+  "Tengo veintidós años": {
+    "src": "/narration/lesson-03-words-1.mp3",
+    "start": 3.75,
+    "end": 6.85
+  },
+  "¿Qué hora es?": {
+    "src": "/narration/lesson-03-words-1.mp3",
+    "start": 7.449999999999999,
+    "end": 10.549999999999999
+  },
+  "Es la una": {
+    "src": "/narration/lesson-03-words-1.mp3",
+    "start": 11.049999999999999,
+    "end": 14.15
+  },
+  "Son las dos": {
+    "src": "/narration/lesson-03-words-1.mp3",
+    "start": 14.75,
+    "end": 17.85
+  },
+  "Son las tres y media": {
+    "src": "/narration/lesson-03-words-1.mp3",
+    "start": 18.450000000000003,
+    "end": 22.75
+  },
+  "Son las ocho y cuarto": {
+    "src": "/narration/lesson-03-words-1.mp3",
+    "start": 23.35,
+    "end": 27.650000000000002
+  },
+  "Son las nueve menos cuarto": {
+    "src": "/narration/lesson-03-words-1.mp3",
+    "start": 28.25,
+    "end": 32.550000000000004
+  },
+  "¿Cuánto cuesta?": {
+    "src": "/narration/lesson-03-words-1.mp3",
+    "start": 33.15,
+    "end": 35.95
+  },
+  "Hoy": {
+    "src": "/narration/lesson-03-words-1.mp3",
+    "start": 36.550000000000004,
+    "end": 39.35
+  },
+  "Ayer": {
+    "src": "/narration/lesson-03-words-1.mp3",
+    "start": 39.95,
+    "end": 42.75
+  },
+  "Mañana": {
+    "src": "/narration/lesson-03-words-1.mp3",
+    "start": 43.25,
+    "end": 46.15
+  },
+  "mediodía": {
+    "src": "/narration/lesson-03-words-1.mp3",
+    "start": 46.65,
+    "end": 49.550000000000004
+  },
+  "medianoche": {
+    "src": "/narration/lesson-03-words-1.mp3",
+    "start": 50.050000000000004,
+    "end": 52.95
+  },
+  "horario": {
+    "src": "/narration/lesson-03-words-1.mp3",
+    "start": 53.45,
+    "end": 56.35
+  },
+  "número de teléfono": {
+    "src": "/narration/lesson-03-words-1.mp3",
+    "start": 56.85,
+    "end": 60.050000000000004
+  },
+  "¿A qué hora empieza tu clase?": {
+    "src": "/narration/lesson-03-words-2.mp3",
+    "start": 0.15,
+    "end": 5.05
+  },
+  "¿Podemos hablar el martes?": {
+    "src": "/narration/lesson-03-d1.mp3",
+    "start": 0.15,
+    "end": 3.45
+  },
+  "Sí. ¿A qué hora?": {
+    "src": "/narration/lesson-03-d1.mp3",
+    "start": 3.85,
+    "end": 7.25
+  },
+  "A las tres y media.": {
+    "src": "/narration/lesson-03-d1.mp3",
+    "start": 7.6499999999999995,
+    "end": 11.549999999999999
+  },
+  "¿De la tarde?": {
+    "src": "/narration/lesson-03-d1.mp3",
+    "start": 11.95,
+    "end": 15.35
+  },
+  "Sí, a las quince treinta.": {
+    "src": "/narration/lesson-03-d1.mp3",
+    "start": 15.75,
+    "end": 19.650000000000002
+  },
+  "Perfecto. El martes a las tres y media.": {
+    "src": "/narration/lesson-03-d1.mp3",
+    "start": 20.05,
+    "end": 25.85
+  },
+  "¿Podemos hablar el martes? Sí. ¿A qué hora? A las tres y media. ¿De la tarde? Sí, a las quince treinta. Perfecto. El martes a las tres y media.": {
+    "src": "/narration/lesson-03-d1.mp3",
+    "start": 0,
+    "end": 26.1
+  },
+  "Buenos días. ¿Cuánto cuesta el café?": {
+    "src": "/narration/lesson-03-d2.mp3",
+    "start": 0.15,
+    "end": 4.6499999999999995
+  },
+  "Cuesta ocho reales.": {
+    "src": "/narration/lesson-03-d2.mp3",
+    "start": 5.05,
+    "end": 8.45
+  },
+  "Un café, por favor. ¿Qué hora es?": {
+    "src": "/narration/lesson-03-d2.mp3",
+    "start": 8.85,
+    "end": 13.95
+  },
+  "Son las ocho y cuarto.": {
+    "src": "/narration/lesson-03-d2.mp3",
+    "start": 14.35,
+    "end": 18.35
+  },
+  "Gracias. Mi clase empieza a las nueve.": {
+    "src": "/narration/lesson-03-d2.mp3",
+    "start": 18.75,
+    "end": 23.85
+  },
+  "Aquí tiene. Que tenga un buen día.": {
+    "src": "/narration/lesson-03-d2.mp3",
+    "start": 24.25,
+    "end": 29.450000000000003
+  },
+  "Buenos días. ¿Cuánto cuesta el café? Cuesta ocho reales. Un café, por favor. ¿Qué hora es? Son las ocho y cuarto. Gracias. Mi clase empieza a las nueve. Aquí tiene. Que tenga un buen día.": {
+    "src": "/narration/lesson-03-d2.mp3",
+    "start": 0,
+    "end": 29.7
+  },
+  "Tengo treinta años.": {
+    "src": "/narration/lesson-03-d3.mp3",
+    "start": 3.85,
+    "end": 7.25
+  },
+  "¿Cuál es tu teléfono?": {
+    "src": "/narration/lesson-03-d3.mp3",
+    "start": 7.6499999999999995,
+    "end": 10.95
+  },
+  "Es un ejemplo: cero, uno, dos, tres.": {
+    "src": "/narration/lesson-03-d3.mp3",
+    "start": 11.35,
+    "end": 16.55
+  },
+  "¿Tu clase es el jueves a las siete?": {
+    "src": "/narration/lesson-03-d3.mp3",
+    "start": 16.950000000000003,
+    "end": 22.650000000000002
+  },
+  "Sí, el jueves a las siete de la noche.": {
+    "src": "/narration/lesson-03-d3.mp3",
+    "start": 23.05,
+    "end": 29.450000000000003
+  },
+  "¿Cuántos años tienes? Tengo treinta años. ¿Cuál es tu teléfono? Es un ejemplo: cero, uno, dos, tres. ¿Tu clase es el jueves a las siete? Sí, el jueves a las siete de la noche.": {
+    "src": "/narration/lesson-03-d3.mp3",
+    "start": 0,
+    "end": 29.7
+  },
+  "Poco a poco, se llega lejos.": {
+    "src": "/narration/supplement-01.mp3",
+    "start": 0.05000000000000002,
+    "end": 4.75
+  },
+  "Hola, Diego. Vamos a practicar español.": {
+    "src": "/narration/supplement-01.mp3",
+    "start": 5.1499999999999995,
+    "end": 9.85
+  },
+  "¡Hola! Buenos días.": {
+    "src": "/narration/supplement-01.mp3",
+    "start": 10.25,
+    "end": 13.15
+  },
+  "Buenas tardes. ¿Qué tal?": {
+    "src": "/narration/supplement-01.mp3",
+    "start": 13.549999999999999,
+    "end": 17.05
+  },
+  "Buenas noches. Hasta mañana.": {
+    "src": "/narration/supplement-01.mp3",
+    "start": 17.450000000000003,
+    "end": 20.950000000000003
+  },
+  "Me llamo Diego. Soy de Brasil.": {
+    "src": "/narration/supplement-01.mp3",
+    "start": 21.35,
+    "end": 26.05
+  },
+  "Soy Diego y vivo en Recife.": {
+    "src": "/narration/supplement-01.mp3",
+    "start": 26.450000000000003,
+    "end": 31.150000000000002
+  },
+  "¿Cómo te llamas? Mucho gusto.": {
+    "src": "/narration/supplement-01.mp3",
+    "start": 31.55,
+    "end": 35.65
+  },
+  "Más o menos. ¿Y usted?": {
+    "src": "/narration/supplement-01.mp3",
+    "start": 36.050000000000004,
+    "end": 40.15
+  },
+  "Soy brasileño. Hoy estoy bien.": {
+    "src": "/narration/supplement-01.mp3",
+    "start": 40.550000000000004,
+    "end": 44.65
+  },
+  "Por favor. Gracias. De nada.": {
+    "src": "/narration/supplement-01.mp3",
+    "start": 45.050000000000004,
+    "end": 49.15
+  },
+  "Perdón. Disculpa, ¿cómo te llamas?": {
+    "src": "/narration/supplement-01.mp3",
+    "start": 49.550000000000004,
+    "end": 53.65
+  },
+  "Encantado. Hasta luego. Nos vemos. ¡Adiós!": {
+    "src": "/narration/supplement-01.mp3",
+    "start": 54.050000000000004,
+    "end": 58.75
+  },
+  "¡Hola, Diego!": {
+    "src": "/narration/supplement-01.mp3",
+    "start": 59.15,
+    "end": 61.75
+  },
+  "Buenos días, profesora.": {
+    "src": "/narration/supplement-02.mp3",
+    "start": 0.05000000000000002,
+    "end": 2.95
+  },
+  "Buenas tardes, Lucía.": {
+    "src": "/narration/supplement-02.mp3",
+    "start": 3.35,
+    "end": 6.25
+  },
+  "Buenas noches, hasta mañana.": {
+    "src": "/narration/supplement-02.mp3",
+    "start": 6.6499999999999995,
+    "end": 10.15
+  },
+  "Hola, ¿qué tal?": {
+    "src": "/narration/supplement-02.mp3",
+    "start": 10.549999999999999,
+    "end": 13.45
+  },
+  "Diego, ¿cómo estás?": {
+    "src": "/narration/supplement-02.mp3",
+    "start": 13.85,
+    "end": 16.75
+  },
+  "Buenos días, ¿cómo está usted?": {
+    "src": "/narration/supplement-02.mp3",
+    "start": 17.150000000000002,
+    "end": 21.25
+  },
+  "Estoy muy bien, gracias.": {
+    "src": "/narration/supplement-02.mp3",
+    "start": 21.650000000000002,
+    "end": 25.150000000000002
+  },
+  "Hoy estoy más o menos.": {
+    "src": "/narration/supplement-02.mp3",
+    "start": 25.55,
+    "end": 29.650000000000002
+  },
+  "Estoy bien. ¿Y tú?": {
+    "src": "/narration/supplement-02.mp3",
+    "start": 30.05,
+    "end": 33.550000000000004
+  },
+  "Muy bien. ¿Y usted?": {
+    "src": "/narration/supplement-02.mp3",
+    "start": 33.95,
+    "end": 37.45
+  },
+  "Hola, me llamo Diego.": {
+    "src": "/narration/supplement-02.mp3",
+    "start": 37.85,
+    "end": 41.35
+  },
+  "Soy Diego, mucho gusto.": {
+    "src": "/narration/supplement-02.mp3",
+    "start": 41.75,
+    "end": 45.25
+  },
+  "Hola, ¿cómo te llamas?": {
+    "src": "/narration/supplement-02.mp3",
+    "start": 45.65,
+    "end": 49.15
+  },
+  "Mucho gusto, Ana.": {
+    "src": "/narration/supplement-02.mp3",
+    "start": 49.550000000000004,
+    "end": 52.45
+  },
+  "Encantado de conocerte.": {
+    "src": "/narration/supplement-02.mp3",
+    "start": 52.85,
+    "end": 55.75
+  },
+  "Soy de Brasil y vivo en Recife.": {
+    "src": "/narration/supplement-02.mp3",
+    "start": 56.15,
+    "end": 61.45
+  },
+  "Ahora vivo en Recife.": {
+    "src": "/narration/supplement-03.mp3",
+    "start": 0.05000000000000002,
+    "end": 3.5500000000000003
+  },
+  "Gracias y hasta luego.": {
+    "src": "/narration/supplement-03.mp3",
+    "start": 3.9499999999999997,
+    "end": 7.449999999999999
+  },
+  "Hasta mañana, profesora.": {
+    "src": "/narration/supplement-03.mp3",
+    "start": 7.85,
+    "end": 10.75
+  },
+  "Nos vemos el martes.": {
+    "src": "/narration/supplement-03.mp3",
+    "start": 11.15,
+    "end": 14.65
+  },
+  "Adiós, que tengas un buen día.": {
+    "src": "/narration/supplement-03.mp3",
+    "start": 15.049999999999999,
+    "end": 19.75
+  },
+  "Un café, por favor.": {
+    "src": "/narration/supplement-03.mp3",
+    "start": 20.150000000000002,
+    "end": 23.650000000000002
+  },
+  "Muchas gracias.": {
+    "src": "/narration/supplement-03.mp3",
+    "start": 24.05,
+    "end": 26.650000000000002
+  },
+  "De nada, Diego.": {
+    "src": "/narration/supplement-03.mp3",
+    "start": 27.05,
+    "end": 29.950000000000003
+  },
+  "Perdón, no entiendo.": {
+    "src": "/narration/supplement-03.mp3",
+    "start": 30.35,
+    "end": 33.25
+  },
+  "Disculpa, ¿eres Ana?": {
+    "src": "/narration/supplement-03.mp3",
+    "start": 33.65,
+    "end": 36.550000000000004
+  },
+  "Mi apodo es Didi.": {
+    "src": "/narration/supplement-03.mp3",
+    "start": 36.95,
+    "end": 40.45
+  },
+  "Estoy avergonzado.": {
+    "src": "/narration/supplement-03.mp3",
+    "start": 40.85,
+    "end": 43.45
+  },
+  "apellido": {
+    "src": "/narration/supplement-03.mp3",
+    "start": 43.85,
+    "end": 46.45
+  },
+  "embarazada": {
+    "src": "/narration/supplement-03.mp3",
+    "start": 46.85,
+    "end": 49.45
+  },
+  "exquisito": {
+    "src": "/narration/supplement-03.mp3",
+    "start": 49.85,
+    "end": 52.45
+  },
+  "Diego: de, i, e, ge, o.": {
+    "src": "/narration/supplement-03.mp3",
+    "start": 52.85,
+    "end": 57.550000000000004
+  },
+  "Peña: pe, e, eñe, a.": {
+    "src": "/narration/supplement-03.mp3",
+    "start": 57.95,
+    "end": 62.050000000000004
+  },
+  "Correo: ce, o, erre, erre, e, o.": {
+    "src": "/narration/supplement-04.mp3",
+    "start": 0.05000000000000002,
+    "end": 5.35
+  },
+  "Casa. Hijo. Hola.": {
+    "src": "/narration/supplement-04.mp3",
+    "start": 5.75,
+    "end": 8.65
+  },
+  "Boca. Vaso. Queso.": {
+    "src": "/narration/supplement-04.mp3",
+    "start": 9.049999999999999,
+    "end": 11.95
+  },
+  "Vergüenza. Pingüino.": {
+    "src": "/narration/supplement-04.mp3",
+    "start": 12.35,
+    "end": 14.95
+  },
+  "Pero / perro. Caro / carro.": {
+    "src": "/narration/supplement-04.mp3",
+    "start": 15.35,
+    "end": 20.05
+  },
+  "Gente. Jardín. Trabajo.": {
+    "src": "/narration/supplement-04.mp3",
+    "start": 20.450000000000003,
+    "end": 23.35
+  },
+  "Chico. Queso. México.": {
+    "src": "/narration/supplement-04.mp3",
+    "start": 23.75,
+    "end": 26.650000000000002
+  },
+  "Zapato. Calle. Lluvia. Yo.": {
+    "src": "/narration/supplement-04.mp3",
+    "start": 27.05,
+    "end": 30.55
+  },
+  "Casa: CA-sa. Jardín: jar-DÍN.": {
+    "src": "/narration/supplement-04.mp3",
+    "start": 30.950000000000003,
+    "end": 34.45
+  },
+  "Teléfono: te-LÉ-fo-no.": {
+    "src": "/narration/supplement-04.mp3",
+    "start": 34.85,
+    "end": 37.45
+  },
+  "Mi casa está aquí.": {
+    "src": "/narration/supplement-04.mp3",
+    "start": 37.85,
+    "end": 41.35
+  },
+  "Vivo en esta calle.": {
+    "src": "/narration/supplement-04.mp3",
+    "start": 41.75,
+    "end": 45.25
+  },
+  "Hay mucha gente.": {
+    "src": "/narration/supplement-04.mp3",
+    "start": 45.65,
+    "end": 48.550000000000004
+  },
+  "El jardín es pequeño.": {
+    "src": "/narration/supplement-04.mp3",
+    "start": 48.95,
+    "end": 52.45
+  },
+  "Hola, Ana.": {
+    "src": "/narration/supplement-04.mp3",
+    "start": 52.85,
+    "end": 55.45
+  },
+  "Mi hijo se llama Leo.": {
+    "src": "/narration/supplement-04.mp3",
+    "start": 55.85,
+    "end": 59.95
+  },
+  "El niño lee.": {
+    "src": "/narration/supplement-04.mp3",
+    "start": 60.35,
+    "end": 63.25
+  },
+  "Tengo trabajo hoy.": {
+    "src": "/narration/supplement-05.mp3",
+    "start": 0.05000000000000002,
+    "end": 2.95
+  },
+  "El zapato es azul.": {
+    "src": "/narration/supplement-05.mp3",
+    "start": 3.35,
+    "end": 6.85
+  },
+  "Quiero queso.": {
+    "src": "/narration/supplement-05.mp3",
+    "start": 7.25,
+    "end": 9.85
+  },
+  "El perro es grande.": {
+    "src": "/narration/supplement-05.mp3",
+    "start": 10.25,
+    "end": 13.75
+  },
+  "Soy de Brasil, pero vivo aquí.": {
+    "src": "/narration/supplement-05.mp3",
+    "start": 14.15,
+    "end": 18.85
+  },
+  "El carro es nuevo.": {
+    "src": "/narration/supplement-05.mp3",
+    "start": 19.25,
+    "end": 22.75
+  },
+  "El café es caro.": {
+    "src": "/narration/supplement-05.mp3",
+    "start": 23.150000000000002,
+    "end": 26.650000000000002
+  },
+  "Hoy hay lluvia.": {
+    "src": "/narration/supplement-05.mp3",
+    "start": 27.05,
+    "end": 29.950000000000003
+  },
+  "Yo soy Diego.": {
+    "src": "/narration/supplement-05.mp3",
+    "start": 30.35,
+    "end": 33.25
+  },
+  "Una taza de café.": {
+    "src": "/narration/supplement-05.mp3",
+    "start": 33.65,
+    "end": 37.15
+  },
+  "El carro está en el taller.": {
+    "src": "/narration/supplement-05.mp3",
+    "start": 37.550000000000004,
+    "end": 42.25
+  },
+  "Uso un ratón para trabajar.": {
+    "src": "/narration/supplement-05.mp3",
+    "start": 42.65,
+    "end": 46.75
+  },
+  "Mi correo es diego@ejemplo.com.": {
+    "src": "/narration/supplement-05.mp3",
+    "start": 47.15,
+    "end": 50.65
+  },
+  "rato": {
+    "src": "/narration/supplement-05.mp3",
+    "start": 51.050000000000004,
+    "end": 53.65
+  },
+  "vaso": {
+    "src": "/narration/supplement-05.mp3",
+    "start": 54.050000000000004,
+    "end": 56.65
+  },
+  "oficina": {
+    "src": "/narration/supplement-05.mp3",
+    "start": 57.050000000000004,
+    "end": 59.65
+  },
+  "Cero, uno, dos, tres, cuatro, cinco.": {
+    "src": "/narration/supplement-06.mp3",
+    "start": 0.05000000000000002,
+    "end": 4.75
+  },
+  "Dieciséis, veintidós, treinta y uno.": {
+    "src": "/narration/supplement-06.mp3",
+    "start": 5.1499999999999995,
+    "end": 9.25
+  },
+  "Cien, ciento uno, doscientos, quinientos, mil.": {
+    "src": "/narration/supplement-06.mp3",
+    "start": 9.65,
+    "end": 14.35
+  },
+  "¿Cuál es tu número de teléfono?": {
+    "src": "/narration/supplement-06.mp3",
+    "start": 14.75,
+    "end": 19.450000000000003
+  },
+  "¿Cuánto cuesta? Cuesta diez reales.": {
+    "src": "/narration/supplement-06.mp3",
+    "start": 19.85,
+    "end": 23.950000000000003
+  },
+  "Hoy es martes. Mañana es miércoles.": {
+    "src": "/narration/supplement-06.mp3",
+    "start": 24.35,
+    "end": 29.05
+  },
+  "El veintinueve de diciembre de dos mil veintiséis.": {
+    "src": "/narration/supplement-06.mp3",
+    "start": 29.450000000000003,
+    "end": 35.35
+  },
+  "La reunión es el jueves por la mañana.": {
+    "src": "/narration/supplement-06.mp3",
+    "start": 35.75,
+    "end": 41.65
+  },
+  "Es la una. Son las dos.": {
+    "src": "/narration/supplement-06.mp3",
+    "start": 42.050000000000004,
+    "end": 46.75
+  },
+  "Son las tres y media. Son las ocho y cuarto.": {
+    "src": "/narration/supplement-06.mp3",
+    "start": 47.15,
+    "end": 54.25
+  },
+  "La clase empieza a las siete.": {
+    "src": "/narration/supplement-06.mp3",
+    "start": 54.65,
+    "end": 59.35
+  },
+  "¿Cuántos años tienes, Diego?": {
+    "src": "/narration/supplement-06.mp3",
+    "start": 59.75,
+    "end": 63.25
+  },
+  "boca": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 0.05000000000000002,
+    "end": 2.65
+  },
+  "ce": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 3.0500000000000003,
+    "end": 5.6499999999999995
+  },
+  "de": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 6.05,
+    "end": 8.65
+  },
+  "día": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 9.049999999999999,
+    "end": 11.65
+  },
+  "e": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 12.049999999999999,
+    "end": 14.65
+  },
+  "escuela": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 15.049999999999999,
+    "end": 17.650000000000002
+  },
+  "efe": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 18.05,
+    "end": 20.650000000000002
+  },
+  "familia": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 21.05,
+    "end": 23.650000000000002
+  },
+  "ge": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 24.05,
+    "end": 26.650000000000002
+  },
+  "hache": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 27.05,
+    "end": 29.650000000000002
+  },
+  "i": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 30.05,
+    "end": 32.65
+  },
+  "idea": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 33.050000000000004,
+    "end": 35.65
+  },
+  "jota": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 36.050000000000004,
+    "end": 38.65
+  },
+  "ka": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 39.050000000000004,
+    "end": 41.65
+  },
+  "kilo": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 42.050000000000004,
+    "end": 44.65
+  },
+  "ele": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 45.050000000000004,
+    "end": 47.65
+  },
+  "libro": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 48.050000000000004,
+    "end": 50.65
+  },
+  "eme": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 51.050000000000004,
+    "end": 53.65
+  },
+  "mesa": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 54.050000000000004,
+    "end": 56.65
+  },
+  "ene": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 57.050000000000004,
+    "end": 59.65
+  },
+  "nombre": {
+    "src": "/narration/supplement-08.mp3",
+    "start": 60.050000000000004,
+    "end": 62.65
+  },
+  "eñe": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 0.05000000000000002,
+    "end": 2.65
+  },
+  "o": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 3.0500000000000003,
+    "end": 5.6499999999999995
+  },
+  "ojo": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 6.05,
+    "end": 8.65
+  },
+  "pe": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 9.049999999999999,
+    "end": 11.65
+  },
+  "padre": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 12.049999999999999,
+    "end": 14.65
+  },
+  "cu": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 15.049999999999999,
+    "end": 17.650000000000002
+  },
+  "erre": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 18.05,
+    "end": 20.650000000000002
+  },
+  "ese": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 21.05,
+    "end": 23.650000000000002
+  },
+  "silla": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 24.05,
+    "end": 26.650000000000002
+  },
+  "te": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 27.05,
+    "end": 29.650000000000002
+  },
+  "tarde": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 30.05,
+    "end": 32.65
+  },
+  "u": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 33.050000000000004,
+    "end": 35.65
+  },
+  "uva": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 36.050000000000004,
+    "end": 38.65
+  },
+  "uve": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 39.050000000000004,
+    "end": 41.65
+  },
+  "uve doble": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 42.050000000000004,
+    "end": 44.65
+  },
+  "web": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 45.050000000000004,
+    "end": 47.65
+  },
+  "equis": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 48.050000000000004,
+    "end": 50.65
+  },
+  "taxi": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 51.050000000000004,
+    "end": 53.65
+  },
+  "ye": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 54.050000000000004,
+    "end": 56.65
+  },
+  "zeta": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 57.050000000000004,
+    "end": 59.65
+  },
+  "cero": {
+    "src": "/narration/supplement-09.mp3",
+    "start": 60.050000000000004,
+    "end": 62.65
+  },
+  "Hola, Fernanda. Vamos a practicar español.": {
+    "src": "/narration/fernanda-01.mp3",
+    "start": 0.05000000000000002,
+    "end": 5.25
+  },
+  "Efe, e, erre, ene, a, ene, de, a.": {
+    "src": "/narration/fernanda-01.mp3",
+    "start": 5.75,
+    "end": 12.25
+  },
+  "Fernanda: efe, e, erre, ene, a, ene, de, a.": {
+    "src": "/narration/fernanda-01.mp3",
+    "start": 12.75,
+    "end": 19.950000000000003
+  },
+  "Me llamo Fernanda. Soy de Brasil.": {
+    "src": "/narration/fernanda-01.mp3",
+    "start": 20.450000000000003,
+    "end": 25.650000000000002
+  },
+  "Soy Fernanda y vivo en Recife.": {
+    "src": "/narration/fernanda-01.mp3",
+    "start": 26.150000000000002,
+    "end": 31.35
+  },
+  "¡Hola, Fernanda!": {
+    "src": "/narration/fernanda-01.mp3",
+    "start": 31.85,
+    "end": 35.15
+  },
+  "Fernanda, ¿cómo estás?": {
+    "src": "/narration/fernanda-01.mp3",
+    "start": 35.65,
+    "end": 38.95
+  },
+  "Me llamo Fernanda": {
+    "src": "/narration/fernanda-01.mp3",
+    "start": 39.45,
+    "end": 42.65
+  },
+  "Hola, me llamo Fernanda.": {
+    "src": "/narration/fernanda-01.mp3",
+    "start": 43.15,
+    "end": 47.050000000000004
+  },
+  "Soy Fernanda": {
+    "src": "/narration/fernanda-01.mp3",
+    "start": 47.550000000000004,
+    "end": 50.85
+  },
+  "Soy Fernanda, mucho gusto.": {
+    "src": "/narration/fernanda-01.mp3",
+    "start": 51.35,
+    "end": 55.25
+  },
+  "De nada, Fernanda.": {
+    "src": "/narration/fernanda-01.mp3",
+    "start": 55.75,
+    "end": 59.050000000000004
+  },
+  "Sí, claro. Soy Fernanda.": {
+    "src": "/narration/fernanda-02.mp3",
+    "start": 0.05000000000000002,
+    "end": 3.95
+  },
+  "Encantada. ¿Cómo estás?": {
+    "src": "/narration/fernanda-02.mp3",
+    "start": 4.449999999999999,
+    "end": 7.75
+  },
+  "Me llamo Fernanda. ¿Y usted?": {
+    "src": "/narration/fernanda-02.mp3",
+    "start": 8.25,
+    "end": 12.85
+  },
+  "Mucho gusto. Soy Fernanda.": {
+    "src": "/narration/fernanda-02.mp3",
+    "start": 13.35,
+    "end": 17.25
+  },
+  "Yo soy Fernanda.": {
+    "src": "/narration/fernanda-02.mp3",
+    "start": 17.650000000000002,
+    "end": 21.05
+  },
+  "Mi correo es fernanda@ejemplo.com.": {
+    "src": "/narration/fernanda-02.mp3",
+    "start": 21.55,
+    "end": 25.450000000000003
+  },
+  "Me llamo Fernanda.": {
+    "src": "/narration/fernanda-02.mp3",
+    "start": 25.950000000000003,
+    "end": 29.25
+  },
+  "Fernanda punto dev arroba ejemplo punto com.": {
+    "src": "/narration/fernanda-02.mp3",
+    "start": 29.75,
+    "end": 35.550000000000004
+  },
+  "¿Cuántos años tienes, Fernanda?": {
+    "src": "/narration/fernanda-02.mp3",
+    "start": 36.050000000000004,
+    "end": 39.95
+  }
+}

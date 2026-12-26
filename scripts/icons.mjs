@@ -1,0 +1,3 @@
+import sharp from 'sharp';
+const svg=Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><rect width="512" height="512" rx="110" fill="#FFF9ED"/><rect x="100" y="80" width="312" height="352" rx="36" fill="#DCCCFB" stroke="#7252B5" stroke-width="9"/><path d="M150 86v340" stroke="#7252B5" stroke-width="7"/><path d="M90 150h38m-38 70h38m-38 70h38m-38 70h38" stroke="#7252B5" stroke-width="12" stroke-linecap="round"/><text x="266" y="310" text-anchor="middle" font-family="Arial,sans-serif" font-size="145" font-weight="bold" fill="#65449B">¡h!</text></svg>`);
+for(const size of [192,512])await sharp(svg).resize(size,size).png().toFile(`public/icon-${size}.png`);
